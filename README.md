@@ -35,7 +35,7 @@ The system operates across three core stages:
 #### 1. Real-time Image Classification Pipeline (Vision Transformer)
 *   **Image Collection & Preprocessing:** A dermoscopic image is uploaded to the Gradio web UI. It is resized (e.g., 224x224), normalized, and converted to patches for the model.
 *   **DINOv2 Fine-tuned Model:** We utilized Meta's DINOv2 self-attention-based transformer (fine-tuned on the DermNet dataset) to capture complex global relationships within the image.
-*   **Prediction:** The model outputs the most likely disease label (26 classes) with a high confidence score.
+*   **Prediction:** The model outputs the most likely disease label (23 classes) with a high confidence score.
 
 #### 2. Hybrid RAG and Active Conversational Memory (Updates)
 *   **Active Memory retained between turns:** To fix memory issues, we implemented a system that automatically maintains conversation context (past questions and answers) within the `web_rag_agent.py`.
